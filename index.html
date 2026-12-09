@@ -15,6 +15,8 @@ body{margin:0;background:#F6F2EA}
 a{color:#1C1D1A}a:hover{color:#3F5A3C}
 .serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
 .serif em{font-style:italic;color:#3F5A3C}
+.kicker{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#5C5E58;font-weight:500;margin:0 0 18px}
+.kicker::before{content:"";width:28px;height:1px;background:currentColor;opacity:.7}
 .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#5C5E58;font-weight:500}
 .field label{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#5C5E58;margin-bottom:8px}
 .field input,.field select,.field textarea{width:100%;box-sizing:border-box;padding:14px 16px;border:1px solid #CFC8B9;background:#FBF9F4;font:inherit;font-size:16px;color:#1C1D1A;border-radius:2px}
@@ -38,7 +40,7 @@ a{color:#1C1D1A}a:hover{color:#3F5A3C}
 </header>
 
 <!-- HERO -->
-<section id="top" style="max-width:1280px;margin:0 auto;padding:clamp(36px,8vw,72px) clamp(20px,5vw,40px) clamp(40px,6vw,56px);display:flex;flex-wrap:wrap;gap:clamp(32px,6vw,56px);align-items:flex-end">
+<section id="top" style="max-width:1280px;margin:0 auto;padding:clamp(36px,8vw,72px) clamp(20px,5vw,40px) clamp(64px,9vw,104px);display:flex;flex-wrap:wrap;gap:clamp(32px,6vw,56px);align-items:flex-end">
 <div style="flex:1 1 480px;min-width:0">
 <div class="eyebrow">Sorø &amp; Fuglebjerg · Etableret 2022</div>
 <h1 class="serif" style="font-size:clamp(40px,6.4vw,92px);line-height:.98;margin:22px 0 28px;letter-spacing:-.01em">Et lille lokalt ejendomsselskab – med boliger, hvor vi <em>kender bedst.</em></h1>
@@ -66,21 +68,26 @@ a{color:#1C1D1A}a:hover{color:#3F5A3C}
 </section>
 
 <!-- OM -->
-<section id="om" style="max-width:1280px;margin:0 auto;padding:clamp(56px,10vw,96px) clamp(20px,5vw,40px) clamp(40px,8vw,72px);display:flex;flex-wrap:wrap;gap:clamp(20px,5vw,56px)">
-<div style="flex:1 1 300px"><div class="eyebrow">01 · Om os</div><h2 class="serif" style="font-size:clamp(36px,7vw,52px);line-height:1;margin:16px 0 0">Om selskabet</h2></div>
+<section id="om" style="background:#F6F2EA">
+<div style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,40px)"><div style="border-top:1px solid rgba(28,29,26,.14);padding:clamp(64px,9vw,104px) 0;display:flex;flex-wrap:wrap;gap:clamp(20px,5vw,56px)">
+<div style="flex:1 1 300px"><div class="kicker">01 · Om os</div><h2 class="serif" style="font-size:clamp(36px,6vw,56px);line-height:1;margin:0">Om <em>selskabet.</em></h2></div>
 <div style="flex:2 1 520px;min-width:0">
 <p style="font-size:clamp(17px,4vw,19px);line-height:1.65;margin:0 0 20px">Køhler Ejendomme er et lille familieejet selskab. Vi forbedrer eksisterende bygninger frem for at jagte det hurtige afkast – og vi ser efter steder, hvor vi kan skabe nye, gode boliger.</p>
 <p style="font-size:17px;line-height:1.65;color:#5C5E58;margin:0 0 32px">Selskabet drives af far og søn, Anders og Malthe Køhler-Johansen. Anders har årtiers erfaring som arkitekt, og Malthe arbejder med energi- og driftsoptimering af eksisterende bygninger.</p>
 <blockquote class="serif" style="margin:0;font-size:clamp(24px,5.5vw,32px);line-height:1.2;border-top:1px solid #CFC8B9;padding-top:24px">"Vi ejer få ejendomme, men vi gør os <em>umage</em> med dem, vi har."</blockquote>
 </div>
+</div></div>
 </section>
 
 <!-- EJENDOMME -->
-<section id="ejendomme" style="max-width:1280px;margin:0 auto;padding:24px clamp(20px,5vw,40px) clamp(56px,10vw,96px)">
-<div class="eyebrow">02 · Vores ejendomme</div>
-<h2 class="serif" style="font-size:clamp(36px,7vw,52px);line-height:1;margin:16px 0 40px">Vores ejendomme.</h2>
+<section id="ejendomme" style="background:#EFEAE0">
+<div style="max-width:1280px;margin:0 auto;padding:clamp(64px,9vw,104px) clamp(20px,5vw,40px)">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 56px;margin-bottom:clamp(32px,5vw,48px)">
+<div style="flex:1 1 300px"><div class="kicker">02 · Ejendomme</div><h2 class="serif" style="font-size:clamp(36px,6vw,56px);line-height:1;margin:0">To ejendomme – <em>og flere på vej.</em></h2></div>
+<p style="flex:1 1 320px;max-width:44ch;font-size:17px;line-height:1.6;color:#5C5E58;margin:0">Vi køber mindre ejendomme, sætter dem ordentligt i stand og udlejer dem selv. Tryk på en ejendom for at se mere.</p>
+</div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px">
-<article style="background:#FBF9F4;border:1px solid #E2DBCC;display:flex;flex-direction:column">
+<article style="background:#FFFDF8;border:1px solid #E2DBCC;display:flex;flex-direction:column">
 <img src="assets/soroe-hus.jpg" alt="Ejendommen i Sorø bymidte set forfra" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block">
 <div style="padding:clamp(20px,5vw,28px);flex:1 1 auto;display:flex;flex-direction:column">
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 12px"><span class="eyebrow">№ 01 · Sorø Bymidte</span><span style="font-size:12px;background:#E2DBCC;padding:6px 12px;border-radius:999px">Udlejet</span></div>
@@ -89,7 +96,7 @@ a{color:#1C1D1A}a:hover{color:#3F5A3C}
 <button type="button" data-toggle="detalje-soroe" aria-controls="detalje-soroe" aria-expanded="false" style="margin-top:auto;align-self:flex-start;background:none;border:0;border-bottom:1px solid #1C1D1A;padding:4px 0;font:inherit;font-weight:600;font-size:15px;color:#1C1D1A;cursor:pointer;min-height:44px">Læs mere ↓</button>
 </div>
 </article>
-<article style="background:#FBF9F4;border:1px solid #E2DBCC;display:flex;flex-direction:column">
+<article style="background:#FFFDF8;border:1px solid #E2DBCC;display:flex;flex-direction:column">
 <img src="assets/fuglebjerg-facade.jpg" alt="Sandvedvej 4 i Fuglebjerg set fra gaden" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block">
 <div style="padding:clamp(20px,5vw,28px);flex:1 1 auto;display:flex;flex-direction:column">
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 12px"><span class="eyebrow">№ 02 · Sandvedvej 4, Fuglebjerg</span><span style="font-size:12px;background:#3F5A3C;color:#F6F2EA;padding:6px 12px;border-radius:999px">Nye boliger på vej</span></div>
@@ -100,7 +107,7 @@ a{color:#1C1D1A}a:hover{color:#3F5A3C}
 </article>
 </div>
 <div id="detalje-soroe" class="detalje" hidden>
-<div style="margin-top:24px;background:#EFE9DC;padding:clamp(24px,5vw,48px);border:1px solid #E2DBCC">
+<div style="margin-top:24px;background:#FFFDF8;padding:clamp(24px,5vw,48px);border:1px solid #E2DBCC">
 <div style="display:flex;flex-wrap:wrap;gap:clamp(24px,5vw,48px);align-items:flex-start">
 <div style="flex:1 1 320px;min-width:0">
 <div class="eyebrow">№ 01 · Sorø Bymidte</div>
@@ -114,7 +121,7 @@ a{color:#1C1D1A}a:hover{color:#3F5A3C}
 </div>
 </div>
 <div id="detalje-fuglebjerg" class="detalje" hidden>
-<div style="margin-top:24px;background:#EFE9DC;padding:clamp(20px,5vw,40px);border:1px solid #E2DBCC">
+<div style="margin-top:24px;background:#FFFDF8;padding:clamp(20px,5vw,40px);border:1px solid #E2DBCC">
 <div class="eyebrow">№ 02 · Sandvedvej 4, Fuglebjerg</div>
 <h3 class="serif" style="font-size:clamp(28px,3.2vw,40px);line-height:1.05;margin:10px 0 12px;max-width:22ch">Ældre bygning centralt i Fuglebjerg – <em>nyt liv.</em></h3>
 <p style="font-size:16px;line-height:1.6;color:#5C5E58;margin:0;max-width:62ch">Midt i Fuglebjerg, mellem Slagelse og Næstved. Vi bygger ejendommen om til lyse, tidssvarende boliger – 1. sal er færdig, og nu er turen kommet til stueetagen.</p>
@@ -137,31 +144,35 @@ a{color:#1C1D1A}a:hover{color:#3F5A3C}
 <div style="padding-top:20px;border-top:1px solid #CFC8B9"><button type="button" data-close="detalje-fuglebjerg" style="background:#1C1D1A;color:#F6F2EA;border:0;padding:13px 24px;border-radius:999px;font:inherit;font-weight:600;font-size:15px;cursor:pointer">Se mindre ↑</button></div>
 </div>
 </div>
+</div>
 </section>
 
 <!-- HVEM -->
-<section id="hvem" style="max-width:1280px;margin:0 auto;padding:clamp(56px,10vw,96px) clamp(20px,5vw,40px)">
-<div class="eyebrow">03 · To generationer</div>
-<h2 class="serif" style="font-size:clamp(36px,7vw,52px);line-height:1;margin:16px 0 14px">Vi håndterer den daglige drift.</h2>
-<p style="font-size:17px;line-height:1.6;color:#5C5E58;max-width:56ch;margin:0 0 44px">Ingen mellemmænd. Det er os, der tager telefonen, kigger forbi og holder hånd i hanke med tingene.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px">
-<div style="display:flex;gap:clamp(16px,4vw,24px);align-items:flex-start">
-<img src="assets/anders.jpg" alt="Anders Køhler-Johansen" style="width:clamp(96px,26vw,140px);aspect-ratio:14/17;height:auto;object-fit:cover;flex:none">
-<div><h3 class="serif" style="font-size:clamp(24px,5.5vw,30px);margin:0 0 6px;line-height:1.05">Anders Køhler-Johansen</h3><p style="margin:0 0 12px;color:#3F5A3C;font-weight:500">Medejer &amp; arkitekt</p><p style="margin:0;font-size:15px;line-height:1.6;color:#5C5E58">Arkitektur og renovering · 30+ års erfaring</p></div>
+<section id="hvem" style="background:#F6F2EA">
+<div style="max-width:1280px;margin:0 auto;padding:clamp(64px,9vw,104px) clamp(20px,5vw,40px)">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 56px;margin-bottom:clamp(32px,5vw,48px)">
+<div style="flex:1 1 300px"><div class="kicker">03 · To generationer</div><h2 class="serif" style="font-size:clamp(36px,6vw,56px);line-height:1;margin:0">Vi håndterer <em>den daglige drift.</em></h2></div>
+<p style="flex:1 1 320px;max-width:44ch;font-size:17px;line-height:1.6;color:#5C5E58;margin:0">Ingen mellemmænd. Det er os, der tager telefonen, kigger forbi og holder hånd i hanke med tingene.</p>
 </div>
-<div style="display:flex;gap:clamp(16px,4vw,24px);align-items:flex-start">
-<img src="assets/malthe.jpg" alt="Malthe Køhler-Johansen" style="width:clamp(96px,26vw,140px);aspect-ratio:14/17;height:auto;object-fit:cover;flex:none">
-<div><h3 class="serif" style="font-size:clamp(24px,5.5vw,30px);margin:0 0 6px;line-height:1.05">Malthe Køhler-Johansen</h3><p style="margin:0 0 12px;color:#3F5A3C;font-weight:500">Medejer &amp; driftsansvarlig</p><p style="margin:0;font-size:15px;line-height:1.6;color:#5C5E58">Drift, beboerkontakt &amp; energi · 3+ år med energioptimering af bygninger</p></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(16px,3vw,32px)">
+<article style="background:#FFFFFF;border:1px solid #E2DBCC;display:flex;gap:clamp(16px,4vw,28px);align-items:center;padding:clamp(16px,3vw,24px)">
+<img src="assets/anders.jpg" alt="Anders Køhler-Johansen" style="width:clamp(96px,24vw,150px);aspect-ratio:14/17;height:auto;object-fit:cover;flex:none">
+<div><h3 class="serif" style="font-size:clamp(24px,5vw,32px);margin:0 0 6px;line-height:1.05">Anders Køhler-Johansen</h3><p style="margin:0 0 12px;color:#3F5A3C;font-weight:500">Medejer &amp; arkitekt</p><p style="margin:0;font-size:15px;line-height:1.6;color:#5C5E58">Arkitektur og renovering · 30+ års erfaring</p></div>
+</article>
+<article style="background:#FFFFFF;border:1px solid #E2DBCC;display:flex;gap:clamp(16px,4vw,28px);align-items:center;padding:clamp(16px,3vw,24px)">
+<img src="assets/malthe.jpg" alt="Malthe Køhler-Johansen" style="width:clamp(96px,24vw,150px);aspect-ratio:14/17;height:auto;object-fit:cover;flex:none">
+<div><h3 class="serif" style="font-size:clamp(24px,5vw,32px);margin:0 0 6px;line-height:1.05">Malthe Køhler-Johansen</h3><p style="margin:0 0 12px;color:#3F5A3C;font-weight:500">Medejer &amp; driftsansvarlig</p><p style="margin:0;font-size:15px;line-height:1.6;color:#5C5E58">Drift, beboerkontakt &amp; energi · 3+ år med energioptimering af bygninger</p></div>
+</article>
 </div>
 </div>
 </section>
 
 <!-- VENTELISTE -->
 <section id="venteliste" style="background:#1C1D1A;color:#F6F2EA">
-<div style="max-width:1280px;margin:0 auto;padding:clamp(56px,10vw,96px) clamp(20px,5vw,40px);display:flex;flex-wrap:wrap;gap:clamp(32px,6vw,56px)">
+<div style="max-width:1280px;margin:0 auto;padding:clamp(64px,9vw,104px) clamp(20px,5vw,40px);display:flex;flex-wrap:wrap;gap:clamp(32px,6vw,56px)">
 <div style="flex:1 1 340px;min-width:0">
-<div class="eyebrow" style="color:#A9ABA3">04 · Venteliste</div>
-<h2 class="serif" style="font-size:clamp(36px,5vw,68px);line-height:1;margin:16px 0 20px">Skriv dig op til en <em style="color:#A8C3A2">bolig.</em></h2>
+<div class="kicker" style="color:#A9ABA3">04 · Venteliste</div>
+<h2 class="serif" style="font-size:clamp(36px,6vw,56px);line-height:1;margin:0 0 20px">Skriv dig op til en <em style="color:#A8C3A2">bolig.</em></h2>
 <p style="font-size:17px;line-height:1.6;color:#C9C6BD;margin:0">Vi kontakter dig, når en bolig er ved at være klar – og de første på listen hører om stuelejlighederne i Fuglebjerg, før de bliver annonceret.</p>
 </div>
 <form action="https://formspree.io/f/xpwagqyk" method="POST" style="flex:1.4 1 520px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;background:#F6F2EA;color:#1C1D1A;padding:clamp(20px,5vw,32px);border-radius:2px">
